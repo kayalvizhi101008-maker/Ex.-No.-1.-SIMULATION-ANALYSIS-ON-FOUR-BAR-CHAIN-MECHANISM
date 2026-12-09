@@ -53,6 +53,8 @@
 
 
 ## Output:
+<img width="800" height="503" alt="Screenshot 2026-12-09 083315" src="https://github.com/user-attachments/assets/84653ede-dde6-4fbd-8190-cef62601e40b" />
+<img width="776" height="508" alt="Screenshot 2026-12-09 083257" src="https://github.com/user-attachments/assets/dcb7b7ef-5a23-43d2-b582-43db9cd9f069" />
 
 
 ### Name:
